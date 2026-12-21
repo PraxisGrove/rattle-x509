@@ -1,0 +1,5 @@
+from RattleGenerated.Prelude use Bool, leb, ℕ
+
+-- X.509 BasicConstraints pathLenConstraint invariant: intermediate_depth <= max_path_len.
+abbrev pub valid_ca_path_len : ℕ → ℕ → Bool
+valid_ca_path_len intermediate_depth max_path_len = leb intermediate_depth max_path_len
